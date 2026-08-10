@@ -11,8 +11,7 @@ using Microsoft.Extensions.Logging;
 
 namespace API.Controllers
 {
-    [Route("api/[controller]")]
-    public class MembersController(AppDbContext context) : Controller
+    public class MembersController(AppDbContext context) : BaseApiController
     {
         [HttpGet]
         public async Task< ActionResult<List<AppUser>>> GetMembers()
